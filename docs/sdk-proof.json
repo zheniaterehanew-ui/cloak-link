@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-23T15:50:16.168Z",
+  "sdk": "@anomaorg/anoma-app-sdk@2.0.1",
+  "payAddressSpec": "135 bytes (33B Authority + 33B Discovery + 33B Encryption + 32B Nullifier Commitment + 4B CRC32)",
+  "sampleIdentities": [
+    {
+      "label": "Alice (Core Rust)",
+      "payAddress": "3dYRLSgCUsBnYdYmcs7sg3dNUr6MezM5vjhqme63R378hFRCH9g4LW44vgxw9euSCa3uvydyj6BTTFU6kQT86KAp3FNeDY74SLrMwFhfF77JGRz73JDyhBwioCnFk1Z7d1p6tA69rq1PJX9z85MvpGPG8Cei1QAW58pUGFvL4HCahNuWLWzu3QQN",
+      "valid": true,
+      "byteLength": 135,
+      "expectedByteLength": 135,
+      "authorityPublicKeyHex": "0x02a6374ff008713b9ed0abdb4b41f2bffb4d706fb63baf1f69697a4c62a2689451",
+      "discoveryPublicKeyHex": "0x032138e4fafd885b25af962eace3f0cdb1fa4a23ae8b49865b28fa4e990380c704",
+      "encryptionPublicKeyHex": "0x02fc4f5cbc112620a1999739e97054b775660de67759780980daaeb1f1b98822ab",
+      "nullifierKeyCommitmentHex": "0xaaf31539ca806739bc63c08b2fb48fd117908ccc89bbf026ecb14d7f0680ef8e"
+    },
+    {
+      "label": "Bob (BNB Frontend)",
+      "payAddress": "4284r4YoMEQQDcczgqF2oTef2UkkQz5uS7Xc81YYUfiMt6Fk489u74hz3izJE1FyRbpuJ5cVp47P4BA2yUbnm2Dg7zVkYhfYct8g5ZytQYRa7LpfP4XZcYN2CNAUu7MvErGWDiAqCL5kX97cmKS325eon6jB5f8J21KfTaaKBCmp5WwAc7Ue4QGE",
+      "valid": true,
+      "byteLength": 135,
+      "expectedByteLength": 135,
+      "authorityPublicKeyHex": "0x030a9c0ca022b0d105b0c63137138a15346b046a7efe35e46301cd9c49e34f6608",
+      "discoveryPublicKeyHex": "0x0242465d2b58dc76b31cbc518592212ed2ea75dc3a3406d20a8e59af7623980a84",
+      "encryptionPublicKeyHex": "0x037c868c26084ea97ab9b906fa02380d08947fe628b5f8a5329c81a050464be9f5",
+      "nullifierKeyCommitmentHex": "0xfb7ca5f952753465c2166b75a69776683351368b46b51e2a56bdb35e7c874fed"
+    },
+    {
+      "label": "Carol (Security Audit)",
+      "payAddress": "48s4DW3baHtTE9JeSW9iqvyUR8dvZ8ooRtdxUgUoHoWAfQuBoUH3ZCGAFviuDa2yyCX6bzazBpzc8fPm2q6Y6zgz2cPnXJaZS5RRMbsG9sWYZmLu7jxA6HBYzDBdcxCCwTBFBZiEfGQgbdWeExUBHJokzYdR6NnCqmG6HE6WEc6QnoNF1oX4s74f",
+      "valid": true,
+      "byteLength": 135,
+      "expectedByteLength": 135,
+      "authorityPublicKeyHex": "0x032894e37903b361003a7fd42c38829a77dd54f9aa46512dc36486dc7cc9e2383b",
+      "discoveryPublicKeyHex": "0x03c52ea9af1085e8c9f2af1987a6bab4cf783cb1ce1271ae5d59e79e8a45715b53",
+      "encryptionPublicKeyHex": "0x0237906c5770699919a5730a7e67bf4cdc58d7a63ee52958d89e1a3babdebdcf60",
+      "nullifierKeyCommitmentHex": "0x176987db8cd61c3472b9d203884e4b607125d3db20fc9414e38e8503ddcd042e"
+    }
+  ],
+  "samplePayLink": {
+    "url": "https://zheniaterehanew-ui.github.io/cloak-link/#pay=eyJ2IjoxLCJuZXR3b3JrIjoiYnNjIiwiY2hhaW5JZCI6NTYsInBheUFkZHJlc3MiOiIzZFlSTFNnQ1VzQm5ZZFltY3M3c2czZE5VcjZNZXpNNXZqaHFtZTYzUjM3OGhGUkNIOWc0TFc0NHZneHc5ZXVTQ2EzdXZ5ZHlqNkJUVEZVNmtRVDg2S0FwM0ZOZURZNzRTTHJNd0ZoZkY3N0pHUno3M0pEeWhCd2lvQ25GazFaN2QxcDZ0QTY5cnExUEpYOXo4NU12cEdQRzhDZWkxUUFXNThwVUdGdkw0SENhaE51V0xXenUzUVFOIiwidG9rZW4iOiJVU0RUIiwiYW1vdW50IjoiMjUwLjUiLCJsYWJlbCI6IkRlc2lnbiBTcHJpbnQgSW52b2ljZSAjMTA4IiwibWVtbyI6IlNoaWVsZGVkIEJOQiBDaGFpbiBzZXR0bGVtZW50IHZpYSBBbm9tYVBheSJ9",
+    "decodedPayload": {
+      "v": 1,
+      "network": "bsc",
+      "chainId": 56,
+      "payAddress": "3dYRLSgCUsBnYdYmcs7sg3dNUr6MezM5vjhqme63R378hFRCH9g4LW44vgxw9euSCa3uvydyj6BTTFU6kQT86KAp3FNeDY74SLrMwFhfF77JGRz73JDyhBwioCnFk1Z7d1p6tA69rq1PJX9z85MvpGPG8Cei1QAW58pUGFvL4HCahNuWLWzu3QQN",
+      "token": "USDT",
+      "amount": "250.5",
+      "label": "Design Sprint Invoice #108",
+      "memo": "Shielded BNB Chain settlement via AnomaPay"
+    }
+  },
+  "shieldedPayrollPlan": {
+    "token": "USDT",
+    "tokenContract": "0x55d398326f99059fF775485246999027B3197955",
+    "totalAmount": "1000.000001",
+    "totalAtomicUnits": "1000000001000000000000",
+    "recipients": [
+      {
+        "label": "Alice (Core Rust)",
+        "payAddress": "3dYRLSgCUsBnYdYmcs7sg3dNUr6MezM5vjhqme63R378hFRCH9g4LW44vgxw9euSCa3uvydyj6BTTFU6kQT86KAp3FNeDY74SLrMwFhfF77JGRz73JDyhBwioCnFk1Z7d1p6tA69rq1PJX9z85MvpGPG8Cei1QAW58pUGFvL4HCahNuWLWzu3QQN",
+        "weight": 5000,
+        "amount": "500.0000005",
+        "atomicUnits": "500000000500000000000",
+        "crc32Verified": true
+      },
+      {
+        "label": "Bob (BNB Frontend)",
+        "payAddress": "4284r4YoMEQQDcczgqF2oTef2UkkQz5uS7Xc81YYUfiMt6Fk489u74hz3izJE1FyRbpuJ5cVp47P4BA2yUbnm2Dg7zVkYhfYct8g5ZytQYRa7LpfP4XZcYN2CNAUu7MvErGWDiAqCL5kX97cmKS325eon6jB5f8J21KfTaaKBCmp5WwAc7Ue4QGE",
+        "weight": 3000,
+        "amount": "300.0000003",
+        "atomicUnits": "300000000300000000000",
+        "crc32Verified": true
+      },
+      {
+        "label": "Carol (Security Audit)",
+        "payAddress": "48s4DW3baHtTE9JeSW9iqvyUR8dvZ8ooRtdxUgUoHoWAfQuBoUH3ZCGAFviuDa2yyCX6bzazBpzc8fPm2q6Y6zgz2cPnXJaZS5RRMbsG9sWYZmLu7jxA6HBYzDBdcxCCwTBFBZiEfGQgbdWeExUBHJokzYdR6NnCqmG6HE6WEc6QnoNF1oX4s74f",
+        "weight": 2000,
+        "amount": "200.0000002",
+        "atomicUnits": "200000000200000000000",
+        "crc32Verified": true
+      }
+    ],
+    "planSha256": "878e2000efb5d18a406f469c53757eabf83f16dbcf2620c159207f4efa09ae60"
+  },
+  "aesGcmBackupProof": {
+    "ciphertextBytes": 1257,
+    "ciphertextPreviewHex": "0x2559c2d1b98733b590a7d6fbfc3e803a99e52abc99882b...",
+    "roundTripVerified": true
+  }
+}
